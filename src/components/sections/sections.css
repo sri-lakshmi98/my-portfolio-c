@@ -224,24 +224,20 @@
   opacity: 0.8;
 }
 
-.s-service-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 16px;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--yellow);
+.s-inline-link {
+  color: inherit;
   text-decoration: underline;
-  text-underline-offset: 4px;
-  transition: color 0.3s ease, opacity 0.2s ease;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(245, 226, 17, 0.75);
+  transition: text-decoration-color 0.25s ease, color 0.25s ease;
 }
 
-.s-service:hover .s-service-link {
+.s-service:hover .s-inline-link {
   color: var(--red-text);
+  text-decoration-color: var(--red-text);
 }
 
-.s-service-link:hover {
+.s-inline-link:hover {
   opacity: 0.8;
 }
 
