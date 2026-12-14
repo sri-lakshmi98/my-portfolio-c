@@ -57,8 +57,9 @@ export function Label({ children, light }: { children: ReactNode; light?: boolea
 const SERVICES = [
   {
     title: 'Websites that sell',
-    text: 'Layouts, copy and visuals built around what you sell, then taken all the way to a live page in Figma, Framer, HTML and CSS.',
-    tags: ['Web design', 'Visual design', 'HTML & CSS'],
+    text: 'Layouts, copy, and visuals built around what you sell — including graphic design, brand logos, posters, and custom illustrations — taken all the way to a live page in Figma, Framer, HTML and CSS.',
+    tags: ['Web design', 'Graphic design', 'Visual design', 'HTML & CSS'],
+    link: { label: 'Explore graphic design portfolio', href: '#/graphic-design' },
     icon: (
       <>
         <rect x="6" y="10" width="44" height="34" rx="5" />
@@ -130,6 +131,11 @@ export function Services() {
                   <li key={t}>{t}</li>
                 ))}
               </ul>
+              {'link' in s && s.link && (
+                <a className="s-service-link" href={s.link.href}>
+                  {s.link.label} <Arrow />
+                </a>
+              )}
             </article>
           ))}
         </div>

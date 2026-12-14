@@ -224,6 +224,27 @@
   opacity: 0.8;
 }
 
+.s-service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--yellow);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.3s ease, opacity 0.2s ease;
+}
+
+.s-service:hover .s-service-link {
+  color: var(--red-text);
+}
+
+.s-service-link:hover {
+  opacity: 0.8;
+}
+
 /* Projects */
 .s-projects {
   display: flex;
