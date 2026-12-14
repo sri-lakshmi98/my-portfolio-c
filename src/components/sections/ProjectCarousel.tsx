@@ -17,6 +17,7 @@ export type ProjectItem = {
   cta: string;
   href: string;
   caseHref?: string;
+  caseLabel?: string;
   slides: PostcardSlide[];
   tags: string[];
 };
@@ -204,7 +205,7 @@ function ProjectPanel({ project, index, total }: { project: ProjectItem; index: 
       <div className="hc-actions">
         {project.caseHref && (
           <a className="hc-cta" href={project.caseHref}>
-            View Case Study <ArrowIcon />
+            {project.caseLabel ?? 'View Case Study'} <ArrowIcon />
           </a>
         )}
         <a

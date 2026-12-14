@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case File — Shri Lakshmi</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d1814'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%238f110b'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Kalam:wght@400;700&family=League+Spartan:wght@700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <!-- Mobile backdrop when drawer is open -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+    <!-- ================= Left Index Sidebar ================= -->
+    <aside class="index-sidebar" id="index-sidebar" aria-label="Case File Index">
+      <div class="sidebar-header">
+        <div class="sidebar-brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <div>
+            <div class="brand-title">CASE FILE INDEX</div>
+            <div class="brand-sub">Shri Lakshmi • Portfolio</div>
+          </div>
+        </div>
+        <button type="button" class="icon-btn sidebar-close" id="btn-close-sidebar" aria-label="Close index">&times;</button>
+      </div>
+
+      <nav class="index-nav" id="index-nav" aria-label="Case sections"></nav>
+
+      <div class="sidebar-footer">
+        <span class="hint-tip">Tip: Keys 1–0 jump pages 1–10. Click empty background to highlight spots.</span>
+      </div>
+    </aside>
+
+    <!-- ================= Main Workspace ================= -->
+    <div class="workspace-main">
+      <!-- Top HUD + Linear Story Chart -->
+      <header class="top-bar">
+        <div class="top-controls">
+          <button type="button" class="hud-btn" id="btn-toggle-sidebar" aria-expanded="true" aria-controls="index-sidebar">
+            <span aria-hidden="true">&#9776;</span> Index
+          </button>
+          <span class="hud-crumb" id="hud-breadcrumb">Personal File - 1st page</span>
+        </div>
+
+        <div class="top-actions">
+          <span class="step-counter" id="step-counter">1 / 22</span>
+          <button type="button" class="hud-btn" id="btn-prev-hud" title="Previous (Left Arrow)">&#8592; Prev</button>
+          <button type="button" class="hud-btn hud-btn-primary" id="btn-next-hud" title="Next (Right Arrow)">Next &#8594;</button>
+          <button type="button" class="hud-btn" id="btn-restart" title="Restart (R)">Restart <kbd>R</kbd></button>
+        </div>
+      </header>
+
+      <!-- Linear Story Chart -->
+      <section class="story-chart-bar" aria-label="Linear Story Chart">
+        <div class="story-track" id="story-track"></div>
+      </section>
+
+      <!-- Centered Responsive 594x840 Stage -->
+      <main class="desk-viewport" id="desk-viewport">
+        <div class="stage-scaler" id="stage-scaler">
+          <div class="case-stage" id="case-stage">
+            <!-- ================= 1. Personal File - 1st page (START: no left arrow) ================= -->
+            <section class="screen" data-screen="page1" data-title="Personal File - 1st page" aria-label="Personal File - 1st page">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor blood-drops" src="assets/blood-drops.png" alt="" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 332px; top: 38px; width: 205px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <figure class="polaroid anim-item" style="left: 33px; top: 127px; width: 208px; height: 266px;">
+                <div class="polaroid-photo" style="height: 202px;">
+                  <img src="assets/shri-photo.jpg" alt="Shri Lakshmi" draggable="false" />
+                </div>
+                <figcaption class="polaroid-caption" style="font-size: 24px;">Shri Lakshmi</figcaption>
+              </figure>
+
+              <div class="details-list anim-item" style="left: 263px; top: 148px; width: 300px;">
+                <p><span class="lbl">Position -</span> <span class="val">Designer</span></p>
+                <p><span class="lbl">Experience -</span> <span class="val">1.7 Years</span></p>
+                <p><span class="lbl">Github -</span> <a class="ext-link interactive-el" href="https://github.com/sri-lakshmi98" target="_blank" rel="noopener noreferrer">Shri</a></p>
+                <p><span class="lbl">Portfolio -</span> <a class="ext-link interactive-el" href="https://shri-lakshmi-murli.vercel.app/" target="_blank" rel="noopener noreferrer">Vercel</a></p>
+                <p class="email-row"><span class="lbl">Email -</span><a class="ext-link no-underline interactive-el" href="mailto:msrilak345@gmail.com">msrilak345@gmail.com</a></p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 289px; top: 374px; width: 46px; height: 79px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 72px; top: 414px; width: 234px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 240 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M150 11 C76 8, 12 22, 14 45 C16 69, 76 76, 138 73 C198 70, 228 52, 222 33 C216 15, 162 11, 98 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h2 class="hand-title">About Me</h2>
+              </div>
+
+              <p class="body-copy anim-item" style="left: 77px; top: 514px; width: 438px;">
+                Multidisciplinary designer with cross-functional experience across graphic design, UI/UX, web design, and digital marketing. Skilled in building brand-centric digital experiences, crafting intuitive interfaces, and translating business goals into purposeful visuals. Combines creative direction and visual storytelling with user-first product thinking
+              </p>
+
+              <!-- Start page: Right arrow only -->
+              <button type="button" class="arrow-btn arrow-next story-next interactive-el" data-story-next style="right: 26px; bottom: 22px; width: 112px; height: 40px;" aria-label="Next: Investigation Area">
+                <img src="assets/red-arrow.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 2. Investigation Area ================= -->
+            <section class="screen" data-screen="page2" data-title="Investigation Area" aria-label="Personal File - 2nd page">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <div class="heading-oval-wrap anim-item" style="left: 88px; top: 34px; width: 370px; height: 84px;">
+                <svg class="oval-svg" viewBox="0 0 380 88" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M240 12 C125 6, 14 22, 16 46 C18 72, 120 79, 215 76 C310 73, 366 55, 360 34 C354 16, 270 10, 165 16" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title" style="font-size: 36px;">Investigation Area</h1>
+              </div>
+
+              <img class="decor glass-float" src="assets/magnifying-glass.png" alt="" style="left: 280px; top: 6px; width: 362px; height: 272px; object-fit: contain; pointer-events: none; z-index: 6;" draggable="false" />
+
+              <img class="decor" src="assets/map.png" alt="Investigation map" style="left: 9px; top: 247px; width: 585px; height: 390px; object-fit: contain;" draggable="false" />
+              <img class="decor" src="assets/blood-clot-center.png" alt="" style="left: 212px; top: 328px; width: 171px; height: 184px; object-fit: contain; pointer-events: none;" draggable="false" />
+              <img class="decor" src="assets/compass.png" alt="" style="left: 102px; top: 584px; width: 224px; height: 220px; object-fit: contain; pointer-events: none;" draggable="false" />
+
+              <!-- 4 Interactive Investigation Area Hotspots -->
+              <button type="button" class="map-hotspot interactive-el anim-item" data-nav="uiux" style="left: 34px; top: 204px; width: 232px; height: 212px;" aria-label="Open UI/UX Designs">
+                <span class="map-label" style="left: 68px; top: 16px;">UI/UX Designs</span>
+                <img class="map-dart" src="assets/red-pushpin.png" alt="" style="left: 120px; top: 67px;" draggable="false" />
+              </button>
+
+              <button type="button" class="map-hotspot interactive-el anim-item" data-nav="product" style="left: 343px; top: 249px; width: 236px; height: 226px;" aria-label="Open Product Design">
+                <span class="map-label" style="left: 3px; top: 6px;">Product Design</span>
+                <img class="map-dart" src="assets/red-pushpin.png" alt="" style="left: 27px; top: 65px;" draggable="false" />
+              </button>
+
+              <button type="button" class="map-hotspot interactive-el anim-item" data-nav="marketing" style="left: 28px; top: 413px; width: 238px; height: 185px;" aria-label="Open Digital Marketing">
+                <img class="map-dart" src="assets/red-pushpin.png" alt="" style="left: 0px; top: 0px;" draggable="false" />
+                <span class="map-label" style="left: 33px; top: 142px;">Digital Marketing</span>
+              </button>
+
+              <button type="button" class="map-hotspot interactive-el anim-item" data-nav="artwork" style="left: 317px; top: 488px; width: 262px; height: 196px;" aria-label="Open Digital Artwork">
+                <img class="map-dart" src="assets/red-pushpin.png" alt="" style="left: 150px; top: 0px;" draggable="false" />
+                <span class="map-label" style="left: 20px; top: 142px;">Digital Artwork</span>
+              </button>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 3. UI/UX Evidences ================= -->
+            <section class="screen" data-screen="uiux" data-title="UI/UX Evidences" aria-label="Personal File - UI/UX Evidence">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor" src="assets/blood-smear.png" alt="" style="left: -10px; top: 690px; width: 150px; height: 185px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-underline-wrap anim-item" style="left: 140px; top: 52px; width: 340px;">
+                <h1 class="hand-title" style="font-size: 36px;">UI/UX Evidences</h1>
+                <svg class="underline-svg" viewBox="0 0 340 18" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M4 12 L195 14 L334 5" stroke="#8f110b" stroke-width="5" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="aadithya1" style="left: 52px; top: 148px; width: 228px; height: 256px;">
+                <div class="polaroid-photo" style="height: 185px;">
+                  <img src="assets/aadithya-card.png" alt="Aadithya Automations & Security Systems" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 16px; line-height: 1.15;">Aadithya Automations &amp;<br />Security Systems</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="journal" style="left: 300px; top: 148px; width: 228px; height: 256px;">
+                <div class="polaroid-photo" style="height: 185px;">
+                  <img src="assets/our-secret-thumb.png" alt="Our Secret" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">Our Secret</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="portfolio" style="left: 175px; top: 435px; width: 228px; height: 256px;">
+                <div class="polaroid-photo" style="height: 185px;">
+                  <img src="assets/portfolio-full.png" alt="Portfolio" style="object-position: top center;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">Portfolio</span>
+              </button>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 4. Aadithya - 1 ================= -->
+            <section class="screen" data-screen="aadithya1" data-title="Aadithya (Details)" aria-label="Aadithya - 1">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor blood-drops" src="assets/blood-drops.png" alt="" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 318px; top: 38px; width: 215px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="aadithya" style="left: 24px; top: 96px; width: 215px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #fff;">
+                  <img src="assets/aadithya-hero.png" alt="Aadithya screenshot" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 20px;">Click to enlarge</span>
+              </button>
+
+              <div class="details-list anim-item" style="left: 257px; top: 132px; width: 315px;">
+                <p><span class="lbl">Project -</span> <span class="val">Aadithya Automation &amp;<br />Security System</span></p>
+                <p><span class="lbl">Status -</span> <span class="val">Ongoing</span></p>
+                <p><span class="lbl">Deliverables -</span> <span class="val">Website Design,<br />Product Presentation, Line Changes</span></p>
+                <p><span class="lbl">Link -</span> <a class="ext-link interactive-el" href="https://aadithya-security-systems.vercel.app/" target="_blank" rel="noopener noreferrer">Vercel</a></p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 301px; top: 387px; width: 50px; height: 81px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 65px; top: 414px; width: 256px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 260 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M165 11 C82 8, 12 22, 14 45 C16 69, 82 76, 148 73 C215 70, 248 52, 242 33 C236 15, 178 11, 105 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h2 class="hand-title">Description</h2>
+              </div>
+
+              <p class="body-copy anim-item" style="left: 77px; top: 514px; width: 438px;">
+                Developed a professional digital presence for a security and automation business, combining visual direction, typography, color selection and structured layouts. Created product presentations, catalog visuals, multimedia showcases and interactive interface elements to communicate technical solutions clearly while maintaining a cohesive and professional brand experience.
+              </p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 5. Aadithya - 2 (Color Palette) ================= -->
+            <section class="screen" data-screen="aadithya2" data-title="Aadithya (Color Palette)" aria-label="Aadithya - 2">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <div class="heading-oval-wrap anim-item" style="left: 158px; top: 55px; width: 278px; height: 82px;">
+                <svg class="oval-svg" viewBox="0 0 280 86" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M180 11 C90 8, 14 22, 16 45 C18 69, 90 77, 160 74 C232 71, 266 52, 260 33 C254 15, 190 11, 110 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title" style="font-size: 35px;">Color Palette</h1>
+              </div>
+
+              <div class="palette-grid anim-item" style="left: 72px; top: 192px; width: 462px;">
+                <button type="button" class="swatch-card interactive-el" data-copy="#142b46" title="Click to copy #142b46">
+                  <span class="swatch-box" style="background: #142b46;"></span>
+                  <span class="swatch-name">Deep Navy</span>
+                </button>
+                <button type="button" class="swatch-card interactive-el" data-copy="#f5f2ea" title="Click to copy #f5f2ea">
+                  <span class="swatch-box" style="background: #f5f2ea;"></span>
+                  <span class="swatch-name">Off-white</span>
+                </button>
+                <button type="button" class="swatch-card interactive-el" data-copy="#c49a52" title="Click to copy #c49a52">
+                  <span class="swatch-box" style="background: #c49a52;"></span>
+                  <span class="swatch-name">Warm Gold</span>
+                </button>
+                <button type="button" class="swatch-card interactive-el" data-copy="#aab8c5" title="Click to copy #aab8c5">
+                  <span class="swatch-box" style="background: #aab8c5;"></span>
+                  <span class="swatch-name">Blue-grey</span>
+                </button>
+              </div>
+
+              <p class="body-copy anim-item" style="left: 67px; top: 506px; width: 441px;">
+                The colour palette was carefully selected to reflect the brand's core values of trust, security and professionalism. Deep navy establishes reliability, warm gold adds confidence and sophistication, while off-white and soft blue-grey maintain clarity, balance and visual harmony.
+              </p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 6. Journal (Our Secret) ================= -->
+            <section class="screen" data-screen="journal" data-title="Our Secret (Journal)" aria-label="Journal">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor blood-drops" src="assets/blood-drops.png" alt="" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 318px; top: 38px; width: 215px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="journal" style="left: 24px; top: 96px; width: 215px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #141210;">
+                  <img src="assets/journal-spread.png" alt="Our Secret journal page" style="object-position: right center; object-fit: cover;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 20px;">Click to enlarge</span>
+              </button>
+
+              <div class="details-list anim-item" style="left: 257px; top: 132px; width: 315px;">
+                <p><span class="lbl">Project -</span> <span class="val">Digital Journal &amp;<br />Customisation Platform</span></p>
+                <p><span class="lbl">Status -</span> <span class="val"><s>1 API pending</s> -Compkete</span></p>
+                <p><span class="lbl">Deliverables -</span> <span class="val">Customizable Design<br />Template, Digital Journal, Interactive.</span></p>
+                <p><span class="lbl">Link -</span> <a class="ext-link interactive-el" href="https://our-secrets.vercel.app/" target="_blank" rel="noopener noreferrer">Vercel</a></p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 301px; top: 387px; width: 50px; height: 81px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 65px; top: 414px; width: 256px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 260 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M165 11 C82 8, 12 22, 14 45 C16 69, 82 76, 148 73 C215 70, 248 52, 242 33 C236 15, 178 11, 105 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h2 class="hand-title">Description</h2>
+              </div>
+
+              <p class="body-copy anim-item" style="left: 77px; top: 514px; width: 438px;">
+                Designed and developed a personal portfolio that reflects my creative identity through custom chibi character illustration, interactive storytelling and a distinctive visual language. Bringing together my work across graphic design, UI/UX, digital marketing and web development, the portfolio showcases my ability to transform ideas into engaging digital experiences. Explore the portfolio to discover my projects, creative approach and the personality behind my work.
+              </p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 7. Portfolio ================= -->
+            <section class="screen" data-screen="portfolio" data-title="Portfolio (Details)" aria-label="Portfolio">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor blood-drops" src="assets/blood-drops.png" alt="" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 318px; top: 38px; width: 215px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="portfolio" style="left: 24px; top: 96px; width: 215px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px;">
+                  <img src="assets/portfolio-full.png" alt="Shri Lakshmi portfolio" style="object-position: top center;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 20px;">Click to enlarge</span>
+              </button>
+
+              <div class="details-list anim-item" style="left: 257px; top: 132px; width: 315px;">
+                <p><span class="lbl">Project -</span> <span class="val">Personal Branding &amp;<br />Portfolio Design</span></p>
+                <p><span class="lbl">Status -</span> <span class="val">Ongoing (Always)</span></p>
+                <p><span class="lbl">Deliverables -</span> <span class="val">Chibi Character,<br />Visual Storytelling, Personal Branding</span></p>
+                <p><span class="lbl">Link -</span> <a class="ext-link interactive-el" href="https://shri-lakshmi-murli.vercel.app/" target="_blank" rel="noopener noreferrer">Vercel</a></p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 301px; top: 387px; width: 50px; height: 81px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 65px; top: 414px; width: 256px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 260 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M165 11 C82 8, 12 22, 14 45 C16 69, 82 76, 148 73 C215 70, 248 52, 242 33 C236 15, 178 11, 105 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h2 class="hand-title">Description</h2>
+              </div>
+
+              <p class="body-copy anim-item" style="left: 77px; top: 514px; width: 438px;">
+                Designed and developed a personal portfolio that reflects my creative identity through custom chibi character illustration, interactive storytelling and a distinctive visual language. Bringing together my work across graphic design, UI/UX, digital marketing and web development, the portfolio showcases my ability to transform ideas into engaging digital experiences. Explore the portfolio to discover my projects, creative approach and the personality behind my work.
+              </p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 8. Product Design Evidences ================= -->
+            <section class="screen" data-screen="product" data-title="Product Design Evidences" aria-label="Personal File - Product Design Evidence">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor" src="assets/blood-clot-top.png" alt="" style="left: 118px; top: 0px; width: 350px; height: 320px; object-fit: contain; opacity: 0.9;" draggable="false" />
+
+              <div class="heading-underline-wrap anim-item" style="left: 64px; top: 58px; width: 470px;">
+                <h1 class="hand-title" style="font-size: 35px;">Product Design Evidences</h1>
+                <svg class="underline-svg" viewBox="0 0 470 18" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M4 12 L265 15 L464 5" stroke="#8f110b" stroke-width="5" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="tshirt" style="left: 56px; top: 194px; width: 228px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #fff;">
+                  <img src="assets/tshirt-full.png" alt="T-Shirt Design" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">T-Shirt Design</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="keychain" style="left: 318px; top: 194px; width: 228px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: transparent;">
+                  <img src="assets/keychain-full.png" alt="Keychain" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">Keychain</span>
+              </button>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 9. T-shirt Design ================= -->
+            <section class="screen" data-screen="tshirt" data-title="T-Shirt Design" aria-label="T-shirt Design">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <div class="heading-oval-wrap anim-item" style="left: 306px; top: 44px; width: 215px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="tshirt" style="left: 68px; top: 118px; width: 220px; height: 280px;">
+                <div class="polaroid-photo" style="height: 202px; background: #fff;">
+                  <img src="assets/tshirt-full.png" alt="Fighting battles NO ONE SEES T-shirt" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 19px; line-height: 1.15;">Subject<br />Click to enlarge</span>
+              </button>
+
+              <div class="details-list anim-item" style="left: 314px; top: 146px; width: 254px; font-size: 20px;">
+                <p><span class="lbl">Project -</span> <span class="val">Logo Design</span></p>
+                <p><span class="lbl">Tool Used -</span> <span class="val">Canva, Krita</span></p>
+                <p><span class="lbl">Status -</span> <span class="val">Completed</span></p>
+                <p><span class="lbl">Focus -</span> <span class="val">1. Front Print</span></p>
+                <p class="val indent-line">2. Anxiety Inspired</p>
+                <p class="val indent-line">3. Product presentation</p>
+                <p class="val indent-line">4. Color &amp; composition<br />&nbsp;&nbsp;&nbsp;&nbsp;development.</p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 282px; top: 410px; width: 44px; height: 70px; object-fit: contain;" draggable="false" />
+
+              <img class="decor" src="assets/tshirt-blank.png" alt="White T-shirt Mock-up" style="left: 60px; top: 488px; width: 160px; height: 190px; object-fit: contain;" draggable="false" />
+              <span class="plus-sign" style="left: 214px; top: 562px;">+</span>
+
+              <div class="stack-col" style="left: 262px; top: 492px; width: 92px;">
+                <img src="assets/tshirt-woman.png" alt="Digital Artwork" style="width: 78px; height: 88px; object-fit: contain;" draggable="false" />
+                <img src="assets/mist-grey.png" alt="" style="width: 84px; height: 25px; object-fit: contain; margin-top: 2px;" draggable="false" />
+                <img src="assets/mist-pink.png" alt="" style="width: 60px; height: 26px; object-fit: contain; margin-top: 2px;" draggable="false" />
+                <img src="assets/scribble.png" alt="Scribble" style="width: 72px; height: 38px; object-fit: contain; margin-top: 4px;" draggable="false" />
+              </div>
+
+              <span class="plus-sign" style="left: 356px; top: 562px;">+</span>
+
+              <svg viewBox="0 0 180 120" style="position: absolute; left: 402px; top: 522px; width: 175px; height: 118px; pointer-events: none;" aria-hidden="true">
+                <defs>
+                  <path id="tshirt-top-arc" d="M 22,56 A 76,58 0 0,1 158,56" />
+                  <path id="tshirt-bot-arc" d="M 22,74 A 86,52 0 0,0 158,74" />
+                </defs>
+                <text fill="#3d1410" font-family="'Cormorant Garamond', serif" font-size="18" font-weight="600" text-anchor="middle">
+                  <textPath href="#tshirt-top-arc" startOffset="50%">Fighting Battles</textPath>
+                </text>
+                <text fill="#3d1410" font-family="'League Spartan', sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">
+                  <textPath href="#tshirt-bot-arc" startOffset="50%">NO ONE SEES</textPath>
+                </text>
+              </svg>
+
+              <p class="caption-note" style="left: 72px; top: 694px; width: 145px; text-align: center;">White T-shirt<br />Mock-up</p>
+              <p class="caption-note" style="left: 205px; top: 694px; width: 210px; text-align: center;">1. My Digital Artwork<br />2. Some soft mist<br />3. Scribble matching the hair</p>
+              <p class="caption-note" style="left: 416px; top: 694px; width: 158px;">1. Cormorant Garamond<br />2. League Spartan</p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 10. Keychain ================= -->
+            <section class="screen" data-screen="keychain" data-title="Keychain Design" aria-label="Keychain">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <div class="heading-oval-wrap anim-item" style="left: 306px; top: 44px; width: 215px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="keychain" style="left: 68px; top: 118px; width: 220px; height: 280px;">
+                <div class="polaroid-photo" style="height: 202px; background: transparent;">
+                  <img src="assets/keychain-full.png" alt="Chibi keychain" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 19px; line-height: 1.15;">Subject<br />Click to enlarge</span>
+              </button>
+
+              <div class="details-list anim-item" style="left: 314px; top: 146px; width: 255px; font-size: 19px;">
+                <p><span class="lbl">Project -</span> <span class="val">Merchandise &amp;<br />Product Graphic Design</span></p>
+                <p><span class="lbl">Tool Used -</span> <span class="val">Krita</span></p>
+                <p><span class="lbl">Status -</span> <span class="val">Concept Design</span></p>
+                <p><span class="lbl">Focus -</span> <span class="val">Character<br />Illustration, Die-cut<br />Design &amp; Product<br />Presentation</span></p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 282px; top: 414px; width: 46px; height: 72px; object-fit: contain;" draggable="false" />
+
+              <img class="decor" src="assets/keychain-sketch.png" alt="Pencil sketch" style="left: 62px; top: 500px; width: 135px; height: 129px; object-fit: contain; background: #fff;" draggable="false" />
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 215px; top: 558px; width: 40px; height: 52px; object-fit: contain; transform: scaleX(-1) rotate(-95deg);" draggable="false" />
+              <img class="decor" src="assets/keychain-chibi.png" alt="Digital art in Krita" style="left: 254px; top: 512px; width: 120px; height: 114px; object-fit: contain;" draggable="false" />
+              <span class="plus-sign" style="left: 374px; top: 548px;">+</span>
+              <img class="decor" src="assets/keychain-full.png" alt="Acrylic keychain mockup" style="left: 408px; top: 478px; width: 155px; height: 151px; object-fit: contain;" draggable="false" />
+
+              <p class="caption-note" style="left: 68px; top: 656px; width: 130px; text-align: center;">Simple Drawing on<br />sheet with pencil</p>
+              <p class="caption-note" style="left: 224px; top: 656px; width: 146px; text-align: center;">Giving it life through<br />digital art using Krita</p>
+              <p class="caption-note" style="left: 412px; top: 656px; width: 146px;">Given it acrylic style Keychain using grow selection and adding keychain</p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 11. Digital Marketing Evidences (2x2 Group Page) ================= -->
+            <section class="screen" data-screen="marketing" data-title="Digital Market Evidences" aria-label="Personal File - Digital Marketing Evidence">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor" src="assets/blood-splatter.png" alt="" style="left: 382px; top: 445px; width: 235px; height: 165px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-underline-wrap anim-item" style="left: 56px; top: 52px; width: 482px;">
+                <h1 class="hand-title" style="font-size: 35px;">Digital Market Evidences</h1>
+                <svg class="underline-svg" viewBox="0 0 482 18" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M4 12 L270 15 L476 5" stroke="#8f110b" stroke-width="5" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="mkt-mockup" style="left: 62px; top: 134px; width: 224px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #141210;">
+                  <img src="assets/marketing-post.png" alt="Shree Anu Sathya Designers product mockup" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 21px;">Product Mockup</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="mkt-announcement" style="left: 308px; top: 132px; width: 224px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #141210;">
+                  <img src="assets/marketing-announcement.jpg" alt="Shree Anu Sathya Designers announcement" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 21px;">Announcement</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="mkt-story" style="left: 62px; top: 454px; width: 224px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #141210;">
+                  <img src="assets/marketing-story.jpg" alt="Shree Anu Sathya Designers customer story" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 21px;">Customer Story</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="emerald" style="left: 308px; top: 454px; width: 224px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #23151e;">
+                  <img src="assets/emerald-poster.jpg" alt="Emerald Brand Campaign" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 21px;">Emerald Campaign</span>
+              </button>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 12. Shree Anu — Product Mockup ================= -->
+            <section class="screen" data-screen="mkt-mockup" data-title="Shree Anu — Product Mockup" aria-label="Shree Anu Sathya Product Mockup">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <figure class="exhibit-clean-frame anim-item">
+                <img src="assets/marketing-post.png" alt="Shree Anu Sathya Designers product mockup Instagram post" style="image-rendering: high-quality;" draggable="false" />
+              </figure>
+
+              <div class="exhibit-meta-bar anim-item">
+                <h1 class="hand-title exhibit-below-title">Shree Anu — Product Mockup</h1>
+                <p><strong>Shree Anu Sathya Designers</strong> • Embroidered Apparel Showcase</p>
+                <a class="ext-link interactive-el" href="https://www.instagram.com/p/DdwHwDav9uA/?knvt=MTU5aGpvbGNlM29wNw==" target="_blank" rel="noopener noreferrer">
+                  Open Instagram Post &#8599;
+                </a>
+              </div>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 13. Shree Anu — Brand Announcement ================= -->
+            <section class="screen" data-screen="mkt-announcement" data-title="Shree Anu — Announcement" aria-label="Shree Anu Sathya Brand Announcement">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <figure class="exhibit-clean-frame anim-item">
+                <img src="assets/marketing-announcement.jpg" alt="Shree Anu Sathya Designers brand announcement post" style="image-rendering: high-quality;" draggable="false" />
+              </figure>
+
+              <div class="exhibit-meta-bar anim-item">
+                <h1 class="hand-title exhibit-below-title">Shree Anu — Announcement</h1>
+                <p><strong>Shree Anu Sathya Designers</strong> • Brand Re-launch &amp; Identity Post</p>
+                <a class="ext-link interactive-el" href="https://www.instagram.com/p/DdrRjWdTak8/?bqrl=Mmd1NTVrbW5rNXF5" target="_blank" rel="noopener noreferrer">
+                  Open Instagram Post &#8599;
+                </a>
+              </div>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 14. Shree Anu — Customer Story ================= -->
+            <section class="screen" data-screen="mkt-story" data-title="Shree Anu — Customer Story" aria-label="Shree Anu Sathya Customer Story">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <figure class="exhibit-clean-frame anim-item">
+                <img src="assets/marketing-story.jpg" alt="Shree Anu Sathya Designers Indhu customer story post" style="image-rendering: high-quality;" draggable="false" />
+              </figure>
+
+              <div class="exhibit-meta-bar anim-item">
+                <h1 class="hand-title exhibit-below-title">Shree Anu — Customer Story</h1>
+                <p><strong>Shree Anu Sathya Designers</strong> • "Indhu's Kutty Story" Feature</p>
+                <a class="ext-link interactive-el" href="https://www.instagram.com/p/DeZcT8IvlM1/?cnvx=MTk2em1jZm94c2swYg==" target="_blank" rel="noopener noreferrer">
+                  Open Instagram Post &#8599;
+                </a>
+              </div>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 15. Emerald Brand Campaign ================= -->
+            <section class="screen" data-screen="emerald" data-title="Emerald Brand Campaign" aria-label="Emerald Brand Poster">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <figure class="exhibit-clean-frame anim-item">
+                <img src="assets/emerald-poster.jpg" alt="Emerald Brand Campaign Poster" style="image-rendering: high-quality;" draggable="false" />
+              </figure>
+
+              <div class="exhibit-meta-bar anim-item">
+                <h1 class="hand-title exhibit-below-title">Emerald Brand Campaign</h1>
+                <p><strong>Emerald Handbag Collection</strong> • "Not Just Carried. Noticed."</p>
+                <p style="font-size: 16px; opacity: 0.85;">Luxury Product Staging &amp; Campaign Visual</p>
+              </div>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 13. Digital Artwork Evidences ================= -->
+            <section class="screen" data-screen="artwork" data-title="Digital Artwork Evidences" aria-label="Personal File - Digital Artwork Evidence">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor" src="assets/blood-splatter.png" alt="" style="left: 382px; top: 445px; width: 235px; height: 165px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-underline-wrap anim-item" style="left: 68px; top: 52px; width: 465px;">
+                <h1 class="hand-title" style="font-size: 35px;">Digital Artwork Evidences</h1>
+                <svg class="underline-svg" viewBox="0 0 465 18" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M4 12 L265 15 L458 5" stroke="#8f110b" stroke-width="5" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="idcard" style="left: 66px; top: 134px; width: 224px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #191919;">
+                  <img src="assets/id-card-thumb.png" alt="Personal Card" style="object-fit: cover; object-position: left center;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">Personal Card</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="anxious" style="left: 332px; top: 132px; width: 224px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: transparent;">
+                  <img src="assets/anxious-woman.png" alt="Digital Artwork" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">Digital Artwork</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="poster" style="left: 196px; top: 454px; width: 224px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #0d0c0a;">
+                  <img src="assets/ocai-poster.jpg" alt="OCAI Awards 2026 Poster" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">Poster</span>
+              </button>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 16. Personal Card (Clean Showcase) ================= -->
+            <section class="screen" data-screen="idcard" data-title="Personal Card" aria-label="ID Card">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <div class="exhibit-clean-frame exhibit-clean-frame--video anim-item">
+                <div class="idcard-loader" id="idcard-loader" role="status" aria-live="polite">
+                  <div class="loader-ring" aria-hidden="true"></div>
+                  <p class="exhibit-loader-text">Wait a bit..... she is shy !!!!</p>
+                </div>
+                <video class="exhibit-gif" id="idcard-gif" data-src="assets/id-card-anim.mp4" autoplay loop muted playsinline preload="auto" aria-label="Shri Lakshmi animated personal card" hidden></video>
+              </div>
+
+              <div class="exhibit-meta-bar exhibit-meta-bar--video anim-item">
+                <h1 class="hand-title exhibit-below-title" style="font-size: 34px;">Personal Identity Card</h1>
+                <p><strong>Medium:</strong> Digital Illustration &amp; Motion • <strong>Focus:</strong> Character Branding &amp; Script Typography</p>
+                <p class="exhibit-video-note">
+                  Animated personal identity card featuring a custom dark-crimson character illustration and expressive motion reveal with signature script lettering.
+                </p>
+              </div>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 17. OCAI Awards Poster (Clean Showcase) ================= -->
+            <section class="screen" data-screen="poster" data-title="OCAI Awards Poster" aria-label="Poster">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <figure class="exhibit-clean-frame anim-item">
+                <img src="assets/ocai-poster.jpg" alt="OCAI Awards 2026 Poster" style="image-rendering: high-quality;" draggable="false" />
+              </figure>
+
+              <div class="exhibit-meta-bar anim-item">
+                <h1 class="hand-title exhibit-below-title">OCAI Awards 2026 Poster</h1>
+                <p><strong>Client: Peakstars (Season 01)</strong> • Chennai Event Key Visual</p>
+                <p style="font-size: 16px; opacity: 0.85;">Sculpted Trophy, Gold Typography &amp; Hierarchy</p>
+              </div>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 18. Digital Artwork Part - 2 ================= -->
+            <section class="screen" data-screen="logos" data-title="Digital Artwork Part - 2" aria-label="Personal File - Digital Artwork Part 2">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor" src="assets/blood-clot-top.png" alt="" style="left: 118px; top: 0px; width: 350px; height: 320px; object-fit: contain; opacity: 0.9;" draggable="false" />
+
+              <div class="heading-underline-wrap anim-item" style="left: 64px; top: 58px; width: 466px;">
+                <h1 class="hand-title" style="font-size: 35px;">Digital Artwork Part - 2</h1>
+                <svg class="underline-svg" viewBox="0 0 466 18" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M4 12 L260 15 L460 5" stroke="#8f110b" stroke-width="5" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="logo-emerald" style="left: 56px; top: 194px; width: 228px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #fff; padding: 12px;">
+                  <img src="assets/logo-emerald.png" alt="Emerald Luxury Bag Brand Logo" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">Emerald Logo</span>
+              </button>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-nav="logo-vlv" style="left: 318px; top: 194px; width: 228px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #fff; padding: 10px;">
+                  <img src="assets/logo-vlv.png" alt="VLV Restaurant Logo" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 22px;">VLV Logo</span>
+              </button>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 19. Emerald Logo ================= -->
+            <section class="screen" data-screen="logo-emerald" data-title="Emerald (Logo Design)" aria-label="Emerald Logo">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor blood-drops" src="assets/blood-drops.png" alt="" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 318px; top: 38px; width: 215px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="logo-emerald" style="left: 24px; top: 96px; width: 215px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #fff; padding: 12px;">
+                  <img src="assets/logo-emerald.png" alt="Emerald luxury bag brand logo" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 20px;">Click to enlarge</span>
+              </button>
+
+              <div class="details-list anim-item" style="left: 257px; top: 132px; width: 315px;">
+                <p><span class="lbl">Project -</span> <span class="val">Logo Design</span></p>
+                <p><span class="lbl">Brand -</span> <span class="val">Emerald</span></p>
+                <p><span class="lbl">Category -</span> <span class="val">Luxury Bag Brand</span></p>
+                <p><span class="lbl">Tool Used -</span> <span class="val">Photopea, Inkscape</span></p>
+                <p><span class="lbl">Status -</span> <span class="val">Completed</span></p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 301px; top: 387px; width: 50px; height: 81px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 65px; top: 414px; width: 256px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 260 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M165 11 C82 8, 12 22, 14 45 C16 69, 82 76, 148 73 C215 70, 248 52, 242 33 C236 15, 178 11, 105 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h2 class="hand-title">Description</h2>
+              </div>
+
+              <p class="body-copy anim-item" style="left: 77px; top: 514px; width: 438px;">
+                Crafted an opulent metallic gold wordmark for Emerald, a luxury handbag brand. Designed using Inkscape for crisp vector letterforms and Photopea for rich 3D beveling, specular highlights, and the sweeping calligraphic flourish that evokes timeless elegance and exclusivity.
+              </p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 20. VLV Logo ================= -->
+            <section class="screen" data-screen="logo-vlv" data-title="VLV (Logo Design)" aria-label="VLV Logo">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+              <img class="decor blood-drops" src="assets/blood-drops.png" alt="" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 318px; top: 38px; width: 215px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M138 11 C72 8, 12 21, 14 44 C16 68, 70 76, 126 73 C182 70, 211 53, 206 33 C201 16, 154 11, 95 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h1 class="hand-title">Details</h1>
+              </div>
+
+              <button type="button" class="polaroid-btn interactive-el anim-item" data-enlarge="logo-vlv" style="left: 24px; top: 96px; width: 215px; height: 274px;">
+                <div class="polaroid-photo" style="height: 205px; background: #fff; padding: 10px;">
+                  <img src="assets/logo-vlv.png" alt="VLV restaurant logo" style="object-fit: contain;" draggable="false" />
+                </div>
+                <span class="polaroid-caption" style="font-size: 20px;">Click to enlarge</span>
+              </button>
+
+              <div class="details-list anim-item" style="left: 257px; top: 132px; width: 315px;">
+                <p><span class="lbl">Project -</span> <span class="val">Logo Design</span></p>
+                <p><span class="lbl">Brand -</span> <span class="val">VLV</span></p>
+                <p><span class="lbl">Category -</span> <span class="val">Restaurant</span></p>
+                <p><span class="lbl">Tool Used -</span> <span class="val">Photopea, Inkscape</span></p>
+                <p><span class="lbl">Status -</span> <span class="val">Completed</span></p>
+              </div>
+
+              <img class="decor" src="assets/squiggle-arrow.png" alt="" style="left: 301px; top: 387px; width: 50px; height: 81px; object-fit: contain;" draggable="false" />
+
+              <div class="heading-oval-wrap anim-item" style="left: 65px; top: 414px; width: 256px; height: 78px;">
+                <svg class="oval-svg" viewBox="0 0 260 84" fill="none" aria-hidden="true">
+                  <path class="draw-stroke" d="M165 11 C82 8, 12 22, 14 45 C16 69, 82 76, 148 73 C215 70, 248 52, 242 33 C236 15, 178 11, 105 15" stroke="#74362f" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <h2 class="hand-title">Description</h2>
+              </div>
+
+              <p class="body-copy anim-item" style="left: 77px; top: 514px; width: 438px;">
+                Designed a distinctive emblem for VLV, a restaurant brand, creatively intertwining a sculpted spoon, fork, and serving tongs into a flowing monogram. Built with vector precision in Inkscape and finished in Photopea with brushed gold textures and deep emerald-green accents.
+              </p>
+
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+              <button type="button" class="chevron-btn chevron-next story-next interactive-el" data-story-next style="right: 22px; bottom: 20px;" aria-label="Next page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+
+            <!-- ================= 21. End of Case (END: no right arrow) ================= -->
+            <section class="screen" data-screen="end" data-title="End of the Case" aria-label="End">
+              <img class="bg-parchment" src="assets/parchment-bg.png" alt="" draggable="false" />
+              <div class="inner-border"></div>
+
+              <div class="end-copy anim-item">
+                <p class="end-line">The End of the case<br />.........for now</p>
+                <p class="end-line" style="margin-top: 38px;">More evidences to collect<br />in the coming years.....<br />and different way to<br />present.</p>
+                <p class="end-sign">~Lakshmi</p>
+              </div>
+
+              <button type="button" class="end-restart-pill interactive-el" data-nav="page1">
+                Reopen Case File &#8634;
+              </button>
+
+              <!-- End page: Left arrow only -->
+              <button type="button" class="chevron-btn chevron-back story-prev interactive-el" data-story-prev style="left: 22px; bottom: 20px;" aria-label="Previous page">
+                <img src="assets/double-chevron.png" alt="" draggable="false" />
+              </button>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ================= Enlarge Lightbox Modal (pure unobstructed media) ================= -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged image preview">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" data-close-lightbox aria-label="Close enlarged view">&times;</button>
+      <div class="lightbox-media-wrap" id="lightbox-media-wrap" data-close-lightbox></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

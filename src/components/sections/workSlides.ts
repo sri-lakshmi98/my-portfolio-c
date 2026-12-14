@@ -211,3 +211,55 @@ export const ANUSATHYA_SLIDES: PostcardSlide[] = [
     alt: 'Google Business Profile performance: 11 calls, August to October 2026',
   },
 ];
+
+export const GRAPHIC_DESIGN_SLIDES: PostcardSlide[] = [
+  {
+    src: '/graphic-design/assets/ocai-poster.jpg',
+    title: '01 · OCAI Awards 2026 Poster',
+    caption: 'Chennai event key visual for Peakstars Season 01 with sculpted trophy and gold typographic hierarchy.',
+    tag: 'Event Key Visual',
+    alt: 'OCAI Awards 2026 event key visual poster',
+  },
+  {
+    src: '/graphic-design/assets/emerald-poster.jpg',
+    title: '02 · Emerald Brand Campaign',
+    caption: 'Luxury handbag campaign poster: "Not Just Carried. Noticed."',
+    tag: 'Campaign Visual',
+    alt: 'Emerald luxury handbag brand campaign poster',
+  },
+  {
+    src: '/graphic-design/assets/tshirt-full.png',
+    title: '03 · Fighting Battles Apparel Design',
+    caption: 'Front print graphic combining original digital character art, atmospheric mist, and curved serif/sans typography.',
+    tag: 'Product Design',
+    alt: 'Fighting battles NO ONE SEES graphic T-shirt design',
+  },
+  {
+    src: '/graphic-design/assets/keychain-full.png',
+    title: '04 · Chibi Acrylic Keychain',
+    caption: 'Custom chibi character illustration taken from pencil sketch to Krita artwork and die-cut acrylic keychain mockup.',
+    tag: 'Merchandise',
+    alt: 'Custom illustrated acrylic chibi keychain design',
+  },
+  {
+    src: '/graphic-design/assets/logo-emerald.png',
+    title: '05 · Emerald Luxury Wordmark',
+    caption: 'Metallic gold wordmark crafted in Inkscape and Photopea with 3D beveling and calligraphic flourish.',
+    tag: 'Brand Identity',
+    alt: 'Emerald luxury bag brand gold logo',
+  },
+  {
+    src: '/graphic-design/assets/logo-vlv.png',
+    title: '06 · VLV Restaurant Monogram',
+    caption: 'Intertwined spoon, fork, and serving tongs emblem with brushed gold textures and emerald-green accents.',
+    tag: 'Logo Design',
+    alt: 'VLV restaurant monogram emblem logo',
+  },
+  {
+    src: '/graphic-design/assets/anxious-woman.png',
+    title: '07 · Expressive Digital Illustration',
+    caption: 'Atmospheric character artwork exploring emotion, mist textures, and expressive linework.',
+    tag: 'Digital Art',
+    alt: 'Expressive digital character illustration',
+  },
+];

@@ -5,6 +5,7 @@ import { usePageTransition, type PageKey } from './components/PageTransition';
 import { CaseStudyPage } from './components/sections/CaseStudyPage';
 import { NandBhabhiCaseStudyPage } from './components/sections/NandBhabhiCaseStudyPage';
 import { AnusathyaCaseStudyPage } from './components/sections/AnusathyaCaseStudyPage';
+import { GraphicDesignPage } from './components/sections/GraphicDesignPage';
 import { JourneySection } from './components/JourneySection';
 import {
   Contact,
@@ -22,6 +23,7 @@ import { useReveal } from './hooks/useReveal';
 
 const NAV_ITEMS = [
   { label: 'Work', href: '#work' },
+  { label: 'Graphic Design', href: '#/graphic-design' },
   { label: 'Services', href: '#services' },
   { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
@@ -117,7 +119,7 @@ function Home({ active }: { active: boolean }) {
         </a>
 
         <div
-          className={`hidden items-center gap-1 rounded-full border border-white/30 bg-black/20 p-1 text-[17px] text-white backdrop-blur-md md:flex lg:text-[18px] transition-[opacity,transform] duration-300 ease-out ${
+          className={`hidden items-center gap-1 rounded-full border border-white/30 bg-black/20 p-1 text-[15px] text-white backdrop-blur-md md:flex lg:text-[17px] transition-[opacity,transform] duration-300 ease-out ${
             isHeroVisible
               ? 'pointer-events-none opacity-0 -translate-y-2'
               : 'pointer-events-auto opacity-100 translate-y-0'
@@ -129,7 +131,7 @@ function Home({ active }: { active: boolean }) {
               key={item.label}
               href={item.href}
               tabIndex={isHeroVisible ? -1 : 0}
-              className="rounded-full px-5 py-[0.35em] transition-colors duration-200 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black focus-visible:outline-none"
+              className="whitespace-nowrap rounded-full px-3.5 lg:px-5 py-[0.35em] transition-colors duration-200 hover:bg-white hover:text-black focus-visible:bg-white focus-visible:text-black focus-visible:outline-none"
             >
               {item.label}
             </a>
@@ -458,6 +460,7 @@ function Home({ active }: { active: boolean }) {
 function renderCaseStudy(page: PageKey) {
   if (page === 'nand-bhabhi') return <NandBhabhiCaseStudyPage />;
   if (page === 'anusathya') return <AnusathyaCaseStudyPage />;
+  if (page === 'graphic-design') return <GraphicDesignPage />;
   return page === 'aadithya' ? <CaseStudyPage /> : null;
 }
 

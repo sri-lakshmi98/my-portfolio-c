@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export type PageKey = 'home' | 'aadithya' | 'nand-bhabhi' | 'anusathya';
+export type PageKey = 'home' | 'aadithya' | 'nand-bhabhi' | 'anusathya' | 'graphic-design';
 
 type Phase = 'idle' | 'cover' | 'hold' | 'reveal';
 
@@ -13,6 +13,7 @@ export function pageOf(route: string): PageKey {
   if (route.startsWith('#/case-study/nand-bhabhi')) return 'nand-bhabhi';
   if (route.startsWith('#/case-study/anusathya')) return 'anusathya';
   if (route.startsWith('#/case-study/aadithya')) return 'aadithya';
+  if (route.startsWith('#/graphic-design')) return 'graphic-design';
   return 'home';
 }
 
@@ -24,6 +25,8 @@ function labelOf(route: string) {
       return { eyebrow: 'Case study', title: 'Shree Anusathya Designers' };
     case 'aadithya':
       return { eyebrow: 'Case study', title: 'Aadithya Automation' };
+    case 'graphic-design':
+      return { eyebrow: 'Interactive case file', title: 'Graphic Design Portfolio' };
     default:
       return { eyebrow: 'Back to', title: route === '#work' ? 'My work' : 'Home' };
   }
